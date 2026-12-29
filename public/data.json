@@ -1389,6 +1389,20 @@
   },
   "blogs": [
     {
+      "id": "ai-native-startup-suzeai-edu",
+      "title": "Building an AI-Native Startup: Notes from SuZeAI EDU",
+      "date": "2026-12-29",
+      "readTime": "6 min read",
+      "tags": [
+        "AI-Native",
+        "Startup",
+        "EdTech",
+        "AI Agents"
+      ],
+      "snippet": "What changes when you ask \"if AI did this, what would the company look like?\" before every piece of work. My notes on building SuZeAI EDU, an AI learning platform for Vietnamese schools, with a team of at most three people.",
+      "content": "### Why I am writing this\n\nI work as an AI Research Engineer during the day, and in the evenings I build SuZeAI EDU, an AI learning platform for schools, tutoring centres, teachers, pupils and parents in Vietnam (grades 1 to 12). This week I watched a short talk on the \"AI-native\" mindset and it made me look again at how I plan the company. These are my notes. They are not a finished theory; I will come back to them when the product meets real classrooms.\n\n### The question I now ask first\n\nBefore any piece of work, I ask: **if AI did this, what would the company look like?**\n\nMost teams ask the opposite question. They design the company the usual way (a developer for the backend, one for the app, someone for content, someone for support) and then look for places to add AI. An AI-native company starts from the other end. Agents write most of the code, draft the learning material, run the tests and answer the first support questions. People are hired for what AI cannot do yet, or for decisions that a person has to own.\n\nFor SuZeAI EDU this gives a simple goal: **at most three people in 2027**, and every role on the org chart is marked either *human* or *agent*.\n\n### The product is the learning loop, not a chatbot\n\nAdding a chat window to a school app is not AI-native. In our product the AI runs the whole learning loop:\n\n1. find what a pupil does not understand yet,\n2. explain it at the right level,\n3. give practice made for that pupil,\n4. check the work, step by step.\n\nScreens exist to serve that loop. A teacher sees which pupils are stuck and why; a parent sees a short summary; a pupil sees the next thing to practise.\n\n### AI drafts, the computer calculates, the teacher decides\n\nEarly tests taught me one rule I will keep. When the AI checked worked solutions freely, it sometimes marked a correct line as wrong. Now every check is computed three times independently, and a line is called wrong only when two of them agree. Numbers in a teaching aid (a clock, a fraction bar, a chart) are read back from the teacher's own words by ordinary code; if a number is not there, the aid is dropped.\n\nSo the split is: **the AI drafts and suggests, the computer does what can be calculated, and the teacher makes the decision.** No mark reaches a pupil before a teacher has seen it.\n\n### Write every workflow down\n\nAgents can only run what is written. In the repository, the workflow lives in files: how an issue is opened and labelled `ready-for-agent`, how a branch and a pull request are made, what \"done\" means, which coding standards a review checks. New AI abilities are plug-in skills, not code buried inside the assistant.\n\nThe same idea will apply outside the code: preparing lessons, releasing a version, answering a teacher. If a person has to explain a task twice, it should become a written workflow an agent can follow.\n\n### Evals before features\n\nA normal feature can ship with a few tests. An AI feature cannot ship without an **eval**: a set of real cases with a pass threshold. For a learning product, a wrong answer explained with confidence does more harm than no answer. So the rule is simple: no eval, no release.\n\n### The moat is the data, not the model\n\nEveryone can call the same models. What we can own is the feedback loop: each pupil's mistakes, the spaced-repetition history, what a teacher corrected, what the AI remembers about a person (and what that person can review and delete). That data, handled carefully and with consent, is what makes the tenth lesson better than the first.\n\n### Speed and cost\n\n- **Ship every week, and watch one number each week.** For the first class this will be the number of pupils who use it every week.\n- **Use existing models through APIs; do not train our own.** Start with the cheapest model that passes the eval.\n- **Set a cap on AI cost per pupil per month.** In Vietnam, an education product has to be cheap to be used at all.\n\n### What I am still unsure about\n\n- How much a teacher will trust AI drafts in the first weeks, and how fast that trust can be earned.\n- Where the line between \"agent\" and \"human\" really sits for talking with schools and parents.\n- Whether three people is enough once there are real classes, not sample data.\n\nI will test these in 2027: first interviews with teachers, pupils and parents, then one real class for eight weeks. I will write again when I have results.\n\n### Further reading\n\n- [Anthropic — Building effective agents](https://www.anthropic.com/engineering/building-effective-agents)\n- [Claude resources](https://claude.com/resources)\n- [Andrej Karpathy — Software Is Changing (Again)](https://www.youtube.com/watch?v=LCEmiRjPEtQ)\n"
+    },
+    {
       "id": "ai-collective-multi-agent-orchestration",
       "title": "AI-Collective: Orchestrating Programmable AI Workforces with LangGraph",
       "date": "2026-06-28",
@@ -1473,6 +1487,22 @@
     }
   ],
   "privateProjects": [
+    {
+      "id": "suzeai-edu",
+      "name": "SuZeAI EDU",
+      "category": "AI Agents & Orchestration",
+      "description": "AI-native learning platform for schools, tutoring centres, teachers, pupils and parents in Vietnam (grades 1–12). The AI runs the learning loop (find gaps, explain, personalised practice, step-by-step checking), the teacher decides. Smart board with teaching aids for every subject, spaced-repetition review, mistake notebook, per-person memory and multi-tenant permissions in PostgreSQL.",
+      "tech": [
+        "Python",
+        "FastAPI",
+        "LangGraph",
+        "Flutter",
+        "PostgreSQL",
+        "Redis",
+        "MinIO"
+      ],
+      "status": "Private · In development"
+    },
     {
       "id": "ai-collective",
       "name": "AI-Collective",
