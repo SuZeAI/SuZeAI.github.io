@@ -1,0 +1,172 @@
+%% CV of Vu Thanh Tuyen -- AI Research Engineer (senior-level format)
+%% Build: cd cv && latexmk -pdf CV.tex && cp CV.pdf ../public/CV.pdf
+\documentclass[10pt,a4paper]{article}
+
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern}
+\usepackage[a4paper,top=1.3cm,bottom=1.3cm,left=1.5cm,right=1.5cm]{geometry}
+\usepackage{enumitem}
+\usepackage{titlesec}
+\usepackage{xcolor}
+\usepackage{tabularx}
+\usepackage{fontawesome5}
+\usepackage[hidelinks]{hyperref}
+
+\definecolor{accent}{HTML}{1F4E79}
+\definecolor{muted}{HTML}{555555}
+\hypersetup{colorlinks=true,urlcolor=accent,linkcolor=accent,
+  pdftitle={Vu Thanh Tuyen - AI Research Engineer CV},pdfauthor={Vu Thanh Tuyen}}
+
+\pagestyle{empty}
+\setlength{\parindent}{0pt}
+\linespread{1.03}
+
+\titleformat{\section}{\large\bfseries\color{accent}}{}{0pt}{}[\vspace{-6pt}{\color{accent}\rule{\linewidth}{0.6pt}}]
+\titlespacing*{\section}{0pt}{8pt}{4pt}
+
+\setlist[itemize]{leftmargin=1.1em,itemsep=1.2pt,topsep=2pt,parsep=0pt,after=\vspace{4pt},label={\color{accent}\textbullet}}
+
+% \role{Title}{Organisation}{Dates}{Location}
+\newcommand{\role}[4]{%
+  \textbf{#1} \,|\, #2 \hfill {\color{muted}#3}\\[-1pt]
+  {\small\color{muted}\itshape #4}\vspace{1pt}}
+\newcommand{\sub}[1]{\textbf{#1}:~}
+
+\begin{document}
+
+%% ---------------- Header ----------------
+\begin{center}
+  {\Huge\bfseries Vu Thanh Tuyen}\\[3pt]
+  {\large\color{accent} AI Research Engineer \,·\, LLMs, Agentic Systems \& Efficient Inference}\\[5pt]
+  \small
+  \faMapMarker*~Hanoi, Vietnam \quad
+  \href{mailto:tuyenvt455@gmail.com}{\faEnvelope~tuyenvt455@gmail.com} \quad
+  \faPhone~(+84) 896 023 142\\[2pt]
+  \href{https://suzeai.github.io}{\faGlobe~suzeai.github.io} \quad
+  \href{https://github.com/SuZeAI}{\faGithub~SuZeAI} \quad
+  \href{https://www.linkedin.com/in/suzeai/}{\faLinkedin~in/suzeai} \quad
+  \href{https://huggingface.co/suzeai}{\faRobot~huggingface.co/suzeai}
+\end{center}
+
+%% ---------------- Summary ----------------
+\section{Summary}
+AI Research Engineer with 3+ years across research labs and industry, taking LLM and agent work
+from literature review to production. Built multi-agent platforms used by enterprise teams,
+fine-tuned LLaMA-family models (SFT, DPO, RLHF) on multi-GPU A100 clusters, and published in
+graph learning for software security (ICT Express, Q1). Currently co-leading the core of a
+large-scale agentic product at FPT while pursuing a Master's on \textbf{efficient long-context
+inference} for LLMs and agents. Strong in turning vague requirements into stable systems,
+leading small teams, and mentoring.
+
+%% ---------------- Research interests ----------------
+\section{Research Interests}
+LLM agents \& multi-agent orchestration \,·\, long-context inference (efficient attention, KV-cache
+compression, context pruning) \,·\, post-training (SFT, DPO, RLHF, knowledge distillation) \,·\,
+graph neural networks for code and security \,·\, evaluation of agentic systems
+
+%% ---------------- Experience ----------------
+\section{Experience}
+
+\role{AI Research Engineer}{FPT Corporation}{Mar 2026 -- Present}{Hanoi, Vietnam}
+\begin{itemize}
+  \item \sub{Agent platform core} Designed and built the kernel of an enterprise multi-agent
+        co-working platform; it runs stably and is the shared base the wider team builds on.
+  \item \sub{Technical lead} Led the co-working squad: redesigned the agent workflow, split and
+        assigned work, and shipped \textbf{10+ features in 3 weeks} for a product demo watched by
+        \textbf{350+ attendees}, with positive feedback from management and the product owner.
+  \item \sub{Scalable LangGraph backend} Researched agent architectures and rebuilt the LangGraph
+        backend layer to run on multiple workers; built an agent that generates web applications
+        end to end.
+  \item \sub{Quality \& domain} Managed the functional-test team and its shared test flow on top of
+        the kernel; deepened the project-management (PM) domain agents with real users.
+  \item Gave internal talks on agentic workflow surveys and on the platform kernel.
+\end{itemize}
+
+\role{AI Research Engineer}{HBLAB JSC}{May 2025 -- Mar 2026}{Hanoi, Vietnam}
+\begin{itemize}
+  \item \sub{Multi-role agent system} Built an AI project-management system where agents act as PM,
+        tester and other roles, integrated with GitLab and Google Drive via \textbf{MCP}.
+  \item \sub{Test-case generation agent} Generated QA test cases and questions from project
+        specifications, cutting QA workload; rated \textbf{9/10 by QA leads}.
+  \item \sub{Japanese medical information extraction} Built an LLM extraction agent for medical
+        dates with domain-specific data processing and evaluation, reaching \textbf{87\% accuracy}.
+  \item \sub{Code-dependency agent} Built code graphs and applied context engineering so an agent
+        updates dependency information across a codebase when library versions change.
+\end{itemize}
+
+\role{AI Research Engineer}{Viettel Cyber Security}{Dec 2023 -- May 2025}{Hanoi, Vietnam}
+\begin{itemize}
+  \item \sub{LLM post-training} Fine-tuned LLaMA models (7B--17B) on A100 GPUs with SFT, DPO and RLHF,
+        with data-parallel training; studied knowledge distillation and synthetic data from GPT
+        and Gemini, with benchmarking.
+  \item \sub{Training infrastructure} Unified DeepSpeed and Unsloth training into single YAML
+        configurations; built LLM training pipelines with Airflow, MLflow tracking and MinIO storage.
+  \item \sub{Code vulnerability detection} Surveyed the literature, built datasets and trained GNN
+        models over AST, CFG and DFG graphs (PyTorch Lightning, PyG, Hydra, Pytest).
+  \item \sub{Production ML} Shipped a customer-status alert system: data cleaning, SHAP-based feature
+        selection, model training and deployment.
+\end{itemize}
+
+\role{Research Assistant}{PTIT IEC Lab \& Naver Lab}{Sep 2023 -- Present}{Hanoi, Vietnam}
+\begin{itemize}
+  \item Co-led Android malware detection with GNNs over call graphs and fine-tuned Word2Vec
+        embeddings of function names: \textbf{98.8\% F1}
+        (\href{https://github.com/SuZeAI/Detect_Androi_Malware}{code}).
+  \item Built graph-fusion models for smart-contract vulnerability classification, published in
+        ICT Express (\href{https://github.com/SuZeAI/GraphFusionVulDetect-Research}{code}).
+\end{itemize}
+
+%% ---------------- Publications ----------------
+\section{Selected Publications}
+\begin{itemize}
+  \item \textbf{GraphFusionVulDetect: Graph Fusion Detection of Vulnerabilities in Smart Contracts.}
+        \textit{ICT Express} (Q1 journal), 2025.
+  \item \textbf{SlideGen: A Multi-Agent LLM Slide Template Generator.} \textit{FAIR Conference}, 2025.
+  \item \textbf{Android Malware Detection via Call Graphs and GNNs.} \textit{PTIT Academy Journal}, 2024.
+  \item \textbf{A Survey on Long-Context Inference for Large Language Models.} In preparation, 2026.
+\end{itemize}
+
+%% ---------------- Projects ----------------
+\section{Selected Projects \& Open Source}
+\begin{itemize}
+  \item \sub{crewAI (contributor)} Merged PR \#3856 into the multi-agent framework: improved execution
+        stability and added crew streaming (\href{https://github.com/crewAIInc/crewAI}{repo}).
+  \item \sub{AI-Collective} Multi-agent platform for AI-run organisations: six topologies (sequential,
+        ring, mesh, supervisor, tree, custom), 50+ skill toolkits, SSE streaming, human-in-the-loop and
+        knowledge-graph memory. LangGraph, FastAPI, React (\href{https://ai-collective-eight.vercel.app/}{demo}).
+  \item \sub{SuZeAI EDU} AI-native learning platform for K-12 in Vietnam: an agent loop finds gaps,
+        explains, personalises practice and checks step by step; multi-tenant on PostgreSQL. FastAPI,
+        LangGraph, Flutter.
+  \item \sub{SlideGen} Gemini + VLM agent pipeline that turns documents into slide decks
+        (\href{https://github.com/SuZeAI/SlideGenFunctionCalling}{code}).
+  \item \sub{Others} Qwen fine-tuning for TTS text normalisation (80\% accuracy); contrastive GNN
+        malware classification (98\% accuracy); job recommendation with Sentence-Transformers + FAISS.
+\end{itemize}
+
+%% ---------------- Skills ----------------
+\section{Technical Skills}
+\begin{tabularx}{\linewidth}{@{}l X@{}}
+  \textbf{LLM \& Agents}  & LangGraph, crewAI, Google ADK, LangChain, MCP, RAG, context engineering, function calling \\
+  \textbf{Training}       & PyTorch, PyTorch Lightning, Hugging Face Transformers, DeepSpeed, Unsloth, PyG, DGL, scikit-learn \\
+  \textbf{Post-training}  & SFT, DPO, RLHF, knowledge distillation, synthetic data generation, evaluation \\
+  \textbf{MLOps \& Infra} & Docker, Airflow, MLflow, MinIO, FastAPI, PostgreSQL, MongoDB, Redis, Linux, CI/CD \\
+  \textbf{Languages}      & Python, C/C++, Java, TypeScript \,·\, English (working), Vietnamese (native) \\
+\end{tabularx}
+
+%% ---------------- Education ----------------
+\section{Education}
+\role{M.Sc. in Computer Science (in progress)}{PTIT, Hanoi}{2026 -- Present}{Thesis direction: efficient long-context inference for LLMs and agents}
+\vspace{3pt}
+
+\role{B.Eng. in Information Technology}{PTIT, Hanoi}{Sep 2021 -- Mar 2026}{GPA 3.35/4.0 \,·\, Academic Excellence Scholarship \,·\, Australia \& Vietnam Scholarship}
+
+%% ---------------- Honors ----------------
+\section{Honors \& Leadership}
+\begin{itemize}
+  \item \textbf{First Prize (team), National AI Olympiad (OlpAI'25)}; earlier: Rank 1 at PTIT, Top 5 Northern Region, Top 16 nationwide.
+  \item AI Challenge PTIT: 3rd Prize (2024), Prize (2022) \,·\, Thucchien.ai: Top 100 \,·\, Provincial Mathematics Olympiad: 2nd Prize.
+  \item Academic Advisor, PTIT AI Club (PAYT), since 2025 \,·\, Mentor, Samsung AI program (Samsung $\times$ PTIT) \,·\, Organising committee, JAIST $\times$ PTIT.
+\end{itemize}
+
+\end{document}
