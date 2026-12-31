@@ -2,24 +2,21 @@
   "profile": {
     "name": "Vu Thanh Tuyen",
     "title": "AI Research Engineer",
-    "subTitle": "AI Research Engineer | Specialized in LLMs, Agents, and MLOps",
+    "subTitle": "AI Research Engineer | LLMs, Agentic Systems & Efficient Inference",
     "avatar": "./avatar.jpg",
     "location": "Hanoi Capital Region, Vietnam",
-    "bio": "As a passionate and driven AI Research Engineer with a solid foundation in Information Technology and Artificial Intelligence, I continuously seek out opportunities to grow through challenges and innovation.",
-    "journeyIntro": "As an AI Research Engineer and LLM/NLP Engineer, my expertise spans core AI technologies including Large Language Models (LLMs) & Agents, VLM & Vision AI, GNNs, NLP, Computer Vision, and Reinforcement Learning (RL). I have deep expertise in Machine Learning and Deep Learning, with hands-on experience in Fine-Tuning, HuggingFace Transformers, and Function Calling. Beyond research, I specialize in System Design, LLMOPs & MLOps & Security, and DevOps & CI/CD to architect and deploy scalable, secure AI systems. Combining these with a strong focus on Problem Solving and Fullstack Vibe-Coding, I build robust end-to-end applications and thrive in dynamic environments requiring deep technical knowledge and cross-functional versatility.",
+    "bio": "AI Research Engineer with 3+ years across research labs and industry, taking LLM and agent work from literature review to production. I build multi-agent platforms for enterprise teams, post-train LLMs (SFT, DPO, RLHF), and research efficient long-context inference.",
+    "journeyIntro": "AI Research Engineer with 3+ years across research labs and industry. At FPT I co-lead the core of a large-scale agentic product: I built the kernel of an enterprise multi-agent co-working platform, led the squad that shipped 10+ features in 3 weeks for a demo watched by 350+ attendees, and rebuilt a LangGraph backend to run on multiple workers. Before that I fine-tuned LLaMA-family models (SFT, DPO, RLHF) on A100 clusters at Viettel Cyber Security, built MCP-integrated agent systems at HBLAB, and published graph-learning research for software security (ICT Express, Q1). My Master's research at PTIT focuses on efficient long-context inference for LLMs and agents.",
     "tags": [
-      "SLMs & LLMs & Agents",
-      "SLM/LLM/NLP Engineer",
-      "VLM & Vision AI",
-      "Computer Vision",
-      "Reinforcement Learning (RL)",
-      "Problem Solving",
+      "LLM Agents & Multi-Agent Systems",
+      "Long-Context Inference",
+      "Post-training (SFT · DPO · RLHF)",
+      "Graph Neural Networks",
+      "Context Engineering & MCP",
+      "LLMOps & MLOps",
       "System Design",
-      "LLMOPs & MLOps & Security",
-      "DevOps & CI/CD",
-      "Machine Learning",
-      "Deep Learning",
-      "Fullstack Vibe-Coding"
+      "Technical Leadership",
+      "Research Mentoring"
     ],
     "cvUrl": "./CV.pdf",
     "email": "tuyenvt455@gmail.com",
@@ -37,7 +34,7 @@
       "role": "AI Research Engineer",
       "company": "FPT Corporation",
       "period": "March 2026 - Present",
-      "description": "• Researching and deploying state-of-the-art Large Language Model (LLM) agents, building multi-agent frameworks, and architecting scalable enterprise AI systems.\n• Co-leading a team on a large-scale product alongside a senior engineer, owning the core components."
+      "description": "• Agent platform core: designed and built the kernel of an enterprise multi-agent co-working platform; it runs stably and is the shared base the wider team builds on.\n• Technical lead: led the co-working squad, redesigned the agent workflow, split and assigned work, and shipped 10+ features in 3 weeks for a product demo watched by 350+ attendees, with positive feedback from management and the product owner.\n• Scalable LangGraph backend: researched agent architectures and rebuilt the LangGraph backend layer to run on multiple workers; built an agent that generates web applications end to end.\n• Quality & domain: managed the functional-test team and its shared test flow on top of the kernel; deepened the project-management (PM) domain agents with real users.\n• Gave internal talks on agentic workflow surveys and on the platform kernel."
     },
     {
       "role": "Academic Advisor",
@@ -52,7 +49,7 @@
       "description": "• Extractor Date: Developed a Japanese medical-date extraction agent using the OpenAI API, achieving 87% accuracy through domain-specific data processing and evaluation.\n• GenQuestion (Testcase Generation Agent): Built automated test and QA question generation agents based on project specifications, significantly reducing QA workload; evaluated 9/10 by QA Leads.\n• AI-Project (Multi-Role Agent System): Developed an AI-driven project management system with agents acting as PM, Tester, and other roles; integrated with GitLab, Google Drive, and additional tools via MCP to automate project workflows.\n• Agent Dependency: Researched and developed an agent to update source code dependency information when versions change, constructing code graphs and applying context engineering techniques."
     },
     {
-      "role": "AI Assistant",
+      "role": "Research Assistant",
       "company": "PTIT IEC Lab & Naver Lab",
       "period": "September 2023 - Present",
       "description": "• Malware Detection in Android Applications: Co-led a project leveraging Graph Neural Networks (GNNs) with fine-tuned Word2Vec embeddings to model function names in call graphs; exploited shared naming conventions in malware and achieved 98.8% F1-score.\n• Graph Fusion Detection in Smart Contracts: Researched vulnerabilities in smart contracts with a focus on error classification; developed graph-based models using batch training to capture feature interactions. Paper published in ICT Express (Q1 journal).\n• Utilization of Advanced Frameworks: Applied PyTorch, Torch Geometric, Deep Graph Library (DGL), Google Colab, and Kaggle for model training, evaluation, and analysis.\n• Other Experiences: Participation in Knowledge Seminars, NLP Knowledge (CS224N, CS224U); Support for GCN-Computer Vision Project."
@@ -61,15 +58,15 @@
       "role": "AI Research Engineer",
       "company": "Viettel Cyber Security",
       "period": "December 2023 - May 2025",
-      "description": "• Intelligent Code Vulnerability Detection: Conducted problem surveys, reviewed relevant research, collected and analyzed datasets, and built models using AST, CFG, and DFG graphs. Leveraged PyTorch, PyTorch Lightning, Scikit-learn, Torch Geometric, configured via Hydra, and tested with Pytest.\n• Chatbot Development & Model Finetuning: Researched Knowledge Distillation (KD) from large models such as GPT and Gemini; explored synthetic data generation, model construction, and benchmarking. Finetuned LLaMA 7B, 8B, 17B on A100 GPUs (SFT, DPO, RLHF), including experiments with Data Parallel (DP) training.\n• MLOps Experience (Airflow, MLflow, MinIO): Built scalable LLM training pipelines using Airflow, tracked experiments via MLflow, and managed data/model storage with MinIO.\n• Customer Status Alert System (Production): Performed data analysis, cleaning, and SHAP-based feature filtering; trained predictive models and deployed the system to production.\n• LLM Training Configuration (DeepSpeed, Unsloth): Customized training workflows using DeepSpeed and Unsloth, streamlining processes into single YAML configuration files for more efficient LLM training.\n• Other Experiences: Self-Learning & Problem-Solving; Pretrained Language Models (PLMs); Viettel AIHub Competition."
+      "description": "• Intelligent Code Vulnerability Detection: Conducted problem surveys, reviewed relevant research, collected and analyzed datasets, and built models using AST, CFG, and DFG graphs. Leveraged PyTorch, PyTorch Lightning, Scikit-learn, Torch Geometric, configured via Hydra, and tested with Pytest.\n• Chatbot Development & Model Finetuning: Researched Knowledge Distillation (KD) from large models such as GPT and Gemini; explored synthetic data generation, model construction, and benchmarking. Fine-tuned LLaMA models (7B–17B) on A100 GPUs (SFT, DPO, RLHF), including experiments with Data Parallel (DP) training.\n• MLOps Experience (Airflow, MLflow, MinIO): Built scalable LLM training pipelines using Airflow, tracked experiments via MLflow, and managed data/model storage with MinIO.\n• Customer Status Alert System (Production): Performed data analysis, cleaning, and SHAP-based feature filtering; trained predictive models and deployed the system to production.\n• LLM Training Configuration (DeepSpeed, Unsloth): Customized training workflows using DeepSpeed and Unsloth, streamlining processes into single YAML configuration files for more efficient LLM training.\n• Other Experiences: Self-Learning & Problem-Solving; Pretrained Language Models (PLMs); Viettel AIHub Competition."
     }
   ],
   "academia": [
     {
-      "degree": "Master's Program - Posts and Telecommunications Institute of Technology",
+      "degree": "M.Sc. in Computer Science (in progress) - Posts and Telecommunications Institute of Technology",
       "school": "PTIT, Hanoi",
       "period": "2026 - Present",
-      "details": "Graduate study alongside full-time work at FPT, with research focused on efficient long-context inference for LLMs and agents."
+      "details": "Graduate study alongside full-time work at FPT. Thesis direction: efficient long-context inference for LLMs and agents (efficient attention, KV-cache compression, context pruning); survey paper in preparation."
     },
     {
       "degree": "Academic Advisor",
@@ -84,7 +81,7 @@
       ]
     },
     {
-      "degree": "AI Assistant",
+      "degree": "Research Assistant",
       "school": "PTIT IEC Lab & Naver Lab",
       "period": "September 2023 - Present",
       "details": "○ Malware Detection in Android Applications: Co-led a project leveraging Graph Neural Networks (GNNs) with fine-tuned Word2Vec embeddings to model function names in call graphs; exploited shared naming conventions in malware and achieved 98.8% F1-score. ([GitHub](https://github.com/SuZeAI/Detect_Androi_Malware))\n○ Graph Fusion Detection in Smart Contracts: Researched vulnerabilities in smart contracts with a focus on error classification; developed graph-based models using batch training to capture feature interactions. Paper published in ICT Express (Q1 journal). ([GitHub](https://github.com/SuZeAI/GraphFusionVulDetect-Research))\n○ Utilization of Advanced Frameworks: Applied PyTorch, Torch Geometric, Deep Graph Library (DGL), Google Colab, and Kaggle for model training, evaluation, and analysis.\n○ Other Experiences: Participation in Knowledge Seminars, NLP Knowledge (CS224N, CS224U); Support for GCN-Computer Vision Project.",
@@ -96,7 +93,7 @@
       ]
     },
     {
-      "degree": "IT - Posts and Telecommunications Institute of Technology",
+      "degree": "B.Eng. in Information Technology - Posts and Telecommunications Institute of Technology",
       "school": "PTIT, Hanoi",
       "period": "September 2021 - March 2026",
       "details": "GPA: 3.35/4.0. Advisor for PAYT Club, member of IEC and Naver Lab. Recipient of PTIT Academic Scholarships for Excellent GPA (3.6/4 in first-semester)."
@@ -1273,7 +1270,7 @@
   ],
   "publications": [
     {
-      "title": "GraphFusionVulDetect: Graph Fusion Detection in Smart Contracts",
+      "title": "GraphFusionVulDetect: Graph Fusion Detection of Vulnerabilities in Smart Contracts",
       "venue": "ICT Express (Q1 Journal) - Published (2025)",
       "description": "Researched vulnerabilities in smart contracts with a focus on error classification, developing graph-based models using batch training to capture feature interactions."
     },
