@@ -94,7 +94,7 @@ export default function Blog({ blogs }) {
 
         {/* Article Metadata */}
         <div className="space-y-4 pt-2">
-          <h1 className="text-2xl md:text-3xl font-extrabold tracking-tight text-gray-900 dark:text-white leading-tight">
+          <h1 className="text-2xl md:text-3xl font-semibold tracking-tight text-gray-900 dark:text-white leading-tight">
             {activePost.title}
           </h1>
 
@@ -158,7 +158,7 @@ export default function Blog({ blogs }) {
   return (
     <div className="space-y-8 max-w-2xl mx-auto animate-fade-in">
       <div className="space-y-2">
-        <h1 className="text-3xl font-extrabold tracking-tight text-gray-900 dark:text-white">
+        <h1 className="text-3xl font-semibold tracking-tight text-gray-900 dark:text-white">
           Blog
         </h1>
         <p className="text-gray-500 dark:text-gray-400 text-sm">
@@ -199,7 +199,7 @@ export default function Blog({ blogs }) {
                 </span>
               </div>
 
-              <h2 className="text-xl font-extrabold text-gray-900 dark:text-white group-hover:text-rose-600 dark:group-hover:text-rose-400 transition-colors leading-tight">
+              <h2 className="text-xl font-semibold text-gray-900 dark:text-white group-hover:text-rose-600 dark:group-hover:text-rose-400 transition-colors leading-tight">
                 {post.title}
               </h2>
 

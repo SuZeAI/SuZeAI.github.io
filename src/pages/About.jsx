@@ -62,7 +62,7 @@ export default function About({ profile, journey, academia, skills, publications
         {/* Right Side: Details */}
         <div className="flex-1 text-center md:text-left space-y-4">
           <div className="space-y-1.5">
-            <h1 className="text-3xl md:text-4xl font-extrabold tracking-tight text-gray-900 dark:text-white">
+            <h1 className="text-3xl md:text-4xl font-semibold tracking-tight text-gray-900 dark:text-white">
               {profile.name}
             </h1>
             <div className="flex flex-wrap items-center justify-center md:justify-start gap-2 text-gray-600 dark:text-gray-400 font-medium">
@@ -75,7 +75,7 @@ export default function About({ profile, journey, academia, skills, publications
             </div>
           </div>
 
-          <p className="text-gray-600 dark:text-gray-300 max-w-2xl leading-relaxed text-[15px] text-justify">
+          <p className="text-gray-600 dark:text-gray-300 max-w-2xl leading-relaxed text-[15px]">
             {profile.bio}
           </p>
 
@@ -204,7 +204,7 @@ export default function About({ profile, journey, academia, skills, publications
       {/* Featured Journey Intro Text */}
       {profile.journeyIntro && (
         <div className="space-y-4 w-full">
-          <p className="text-gray-700 dark:text-gray-300 text-md leading-relaxed whitespace-pre-line text-justify">
+          <p className="text-gray-700 dark:text-gray-300 text-md leading-relaxed whitespace-pre-line">
             {profile.journeyIntro}
           </p>
         </div>
@@ -219,7 +219,7 @@ export default function About({ profile, journey, academia, skills, publications
           {journey && journey.map((item, idx) => (
             <div key={idx} className="relative space-y-1.5">
               {/* Dot decoration */}
-              <div className="absolute -left-[33px] top-1.5 w-4.5 h-4.5 rounded-full bg-white dark:bg-[#0f0f11] border-2 border-rose-500 flex items-center justify-center">
+              <div className="absolute -left-[33px] top-1.5 w-4.5 h-4.5 rounded-full bg-white dark:bg-[#0d1014] border-2 border-rose-500 flex items-center justify-center">
                 <div className="w-1.5 h-1.5 rounded-full bg-rose-500" />
               </div>
               <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-1">
@@ -230,7 +230,7 @@ export default function About({ profile, journey, academia, skills, publications
                   {item.period}
                 </span>
               </div>
-              <p className="text-sm text-gray-650 dark:text-gray-400 leading-relaxed whitespace-pre-line text-justify">
+              <p className="text-sm text-gray-650 dark:text-gray-400 leading-relaxed whitespace-pre-line">
                 {item.description}
               </p>
             </div>
@@ -258,7 +258,7 @@ export default function About({ profile, journey, academia, skills, publications
                   ) : (
                     <Settings className="w-4.5 h-4.5 shrink-0" />
                   )}
-                  <h3 className="font-extrabold text-[14px] uppercase tracking-wider">
+                  <h3 className="font-semibold text-[14px] uppercase tracking-wider">
                     {category}
                   </h3>
                 </div>
@@ -296,13 +296,13 @@ export default function About({ profile, journey, academia, skills, publications
                   <BookOpen className="w-5 h-5" />
                 </div>
                 <div className="space-y-1 text-left">
-                  <h3 className="font-extrabold text-gray-900 dark:text-white text-[15px] leading-snug">
+                  <h3 className="font-semibold text-gray-900 dark:text-white text-[15px] leading-snug">
                     {pub.title}
                   </h3>
                   <span className="inline-block text-[11px] font-bold text-rose-600 dark:text-rose-455 uppercase tracking-wider">
                     {pub.venue}
                   </span>
-                  <p className="text-xs text-gray-500 dark:text-gray-400 leading-relaxed pt-1 text-justify">
+                  <p className="text-xs text-gray-500 dark:text-gray-400 leading-relaxed pt-1">
                     {pub.description}
                   </p>
                 </div>
@@ -330,8 +330,8 @@ export default function About({ profile, journey, academia, skills, publications
                   <Award className="w-5 h-5" />
                 </div>
                 <div className="space-y-0.5 text-left">
-                  <span className="text-[10px] font-black text-gray-400 uppercase tracking-widest">{comp.year}</span>
-                  <h3 className="font-extrabold text-gray-900 dark:text-white text-[14px]">
+                  <span className="text-[10px] font-semibold text-gray-400 uppercase tracking-widest">{comp.year}</span>
+                  <h3 className="font-semibold text-gray-900 dark:text-white text-[14px]">
                     {comp.title}
                   </h3>
                   <p className="text-xs font-semibold text-rose-600 dark:text-rose-400">
@@ -355,7 +355,7 @@ export default function About({ profile, journey, academia, skills, publications
           {academia && academia.map((item, idx) => (
             <div key={idx} className="relative space-y-1.5">
               {/* Dot decoration */}
-              <div className="absolute -left-[33px] top-1.5 w-4.5 h-4.5 rounded-full bg-white dark:bg-[#0f0f11] border-2 border-gray-400 dark:border-gray-600 flex items-center justify-center">
+              <div className="absolute -left-[33px] top-1.5 w-4.5 h-4.5 rounded-full bg-white dark:bg-[#0d1014] border-2 border-gray-400 dark:border-gray-600 flex items-center justify-center">
                 <div className="w-1.5 h-1.5 rounded-full bg-gray-400 dark:bg-gray-600" />
               </div>
               <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-1">
@@ -369,7 +369,7 @@ export default function About({ profile, journey, academia, skills, publications
               <p className="text-sm font-semibold text-gray-655 dark:text-gray-300">
                 {item.school}
               </p>
-              <div className="text-sm text-gray-550 dark:text-gray-400 leading-relaxed text-justify">
+              <div className="text-sm text-gray-550 dark:text-gray-400 leading-relaxed">
                 {renderFormattedText(item.details)}
               </div>
             </div>
@@ -382,7 +382,7 @@ export default function About({ profile, journey, academia, skills, publications
       {/* Let's Connect Call Section */}
       <div className="bg-gray-50 dark:bg-gray-900/30 rounded-xl p-6 md:p-8 border border-gray-100 dark:border-gray-850/60 flex flex-col md:flex-row md:items-center justify-between gap-6">
         <div className="space-y-2 text-center md:text-left">
-          <h2 className="text-xl font-extrabold text-gray-900 dark:text-white">Let's Connect</h2>
+          <h2 className="text-xl font-semibold text-gray-900 dark:text-white">Let's Connect</h2>
           <p className="text-sm text-gray-500 dark:text-gray-400">
             Have an interesting AI project or researcher role? Let's book a call and talk.
           </p>

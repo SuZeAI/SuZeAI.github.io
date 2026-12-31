@@ -44,7 +44,7 @@ export default function Academia({ academia }) {
   return (
     <div className="space-y-8 animate-fade-in">
       <div className="space-y-2">
-        <h1 className="text-3xl font-extrabold tracking-tight text-gray-900 dark:text-white">
+        <h1 className="text-3xl font-semibold tracking-tight text-gray-900 dark:text-white">
           Academia & Research
         </h1>
         <p className="text-gray-500 dark:text-gray-400 text-sm">
@@ -68,7 +68,7 @@ export default function Academia({ academia }) {
                     <GraduationCap className="w-5 h-5 shrink-0" />
                     <span className="text-xs font-bold uppercase tracking-wider">Education & Research Roles</span>
                   </div>
-                  <h3 className="text-lg md:text-xl font-extrabold text-gray-900 dark:text-white leading-tight">
+                  <h3 className="text-lg md:text-xl font-semibold text-gray-900 dark:text-white leading-tight">
                     {edu.degree}
                   </h3>
                   <p className="text-sm font-semibold text-gray-650 dark:text-gray-300">
@@ -81,7 +81,7 @@ export default function Academia({ academia }) {
                 </span>
               </div>
 
-              <div className="text-sm text-gray-550 dark:text-gray-400 leading-relaxed text-justify">
+              <div className="text-sm text-gray-550 dark:text-gray-400 leading-relaxed">
                 {renderFormattedText(edu.details)}
               </div>
 
@@ -148,7 +148,7 @@ export default function Academia({ academia }) {
               <Award className="w-6 h-6" />
             </div>
             <div className="space-y-1.5">
-              <h3 className="font-extrabold text-gray-900 dark:text-white text-[16px]">
+              <h3 className="font-semibold text-gray-900 dark:text-white text-[16px]">
                 Research Interests & Dev Skills
               </h3>
               <p className="text-sm text-gray-550 dark:text-gray-400 leading-relaxed">

@@ -97,7 +97,7 @@ export default function PrivateProjects({ privateProjects }) {
       {/* Header */}
       <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4 border-b border-gray-100 dark:border-gray-900/60 pb-6">
         <div className="space-y-2">
-          <h1 className="text-3xl font-extrabold tracking-tight text-gray-900 dark:text-white">
+          <h1 className="text-3xl font-semibold tracking-tight text-gray-900 dark:text-white">
             Lab
           </h1>
           <p className="text-gray-500 dark:text-gray-400 text-sm">
@@ -120,7 +120,7 @@ export default function PrivateProjects({ privateProjects }) {
             placeholder="Search projects, categories, tags..."
             value={searchQuery}
             onChange={(e) => setSearchQuery(e.target.value)}
-            className="w-full pl-10 pr-4 py-2 text-sm bg-white dark:bg-[#0f0f11] text-gray-900 dark:text-white rounded border border-gray-200 dark:border-gray-800 focus:outline-none focus:border-rose-500 focus:ring-1 focus:ring-rose-500 transition-colors"
+            className="w-full pl-10 pr-4 py-2 text-sm bg-white dark:bg-[#0d1014] text-gray-900 dark:text-white rounded border border-gray-200 dark:border-gray-800 focus:outline-none focus:border-rose-500 focus:ring-1 focus:ring-rose-500 transition-colors"
           />
         </div>
       </div>
@@ -197,7 +197,7 @@ export default function PrivateProjects({ privateProjects }) {
                     <div className="space-y-3">
                       {/* Title */}
                       <div className="flex items-start justify-between gap-4 min-w-0">
-                        <h3 className="font-extrabold text-gray-900 dark:text-white group-hover:text-rose-600 dark:group-hover:text-rose-400 transition-colors text-[16px] leading-snug break-words min-w-0 flex-1">
+                        <h3 className="font-semibold text-gray-900 dark:text-white group-hover:text-rose-600 dark:group-hover:text-rose-400 transition-colors text-[16px] leading-snug break-words min-w-0 flex-1">
                           {project.name}
                         </h3>
                         <span className="flex items-center gap-1 text-gray-500 dark:text-gray-400 bg-gray-55 dark:bg-gray-800/50 px-2 py-0.5 rounded text-[10px] font-bold uppercase tracking-wider shrink-0">

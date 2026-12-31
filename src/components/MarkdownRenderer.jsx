@@ -179,7 +179,7 @@ export default function MarkdownRenderer({ content }) {
         continue;
       }
       if (line.startsWith('# ')) {
-        elements.push(<h1 key={`h1-${keyIdx}`} className="text-2xl font-extrabold text-gray-900 dark:text-white mt-8 mb-4">{line.slice(2)}</h1>);
+        elements.push(<h1 key={`h1-${keyIdx}`} className="text-2xl font-semibold text-gray-900 dark:text-white mt-8 mb-4">{line.slice(2)}</h1>);
         continue;
       }
 

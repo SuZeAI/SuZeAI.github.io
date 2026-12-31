@@ -270,7 +270,7 @@ export default function App() {
   // Render Loader
   if (loading) {
     return (
-      <div className="min-h-screen bg-[#f9fafb] dark:bg-[#0f0f11] flex flex-col items-center justify-center text-gray-500 dark:text-gray-400">
+      <div className="min-h-screen bg-[#f6f5f1] dark:bg-[#0d1014] flex flex-col items-center justify-center text-gray-500 dark:text-gray-400">
         <div className="w-10 h-10 border-4 border-rose-500 border-t-transparent rounded-full animate-spin mb-4" />
         <span className="text-xs font-bold uppercase tracking-widest animate-pulse">Loading Portfolio...</span>
       </div>
@@ -280,11 +280,11 @@ export default function App() {
   // Render Error
   if (error) {
     return (
-      <div className="min-h-screen bg-[#f9fafb] dark:bg-[#0f0f11] flex flex-col items-center justify-center px-6 text-center">
+      <div className="min-h-screen bg-[#f6f5f1] dark:bg-[#0d1014] flex flex-col items-center justify-center px-6 text-center">
         <div className="w-12 h-12 bg-red-50 dark:bg-red-950/20 text-red-500 rounded-full flex items-center justify-center mb-4">
           <ShieldAlert className="w-6 h-6" />
         </div>
-        <h2 className="text-xl font-extrabold text-gray-900 dark:text-white mb-2">Error Loading Portfolio Database</h2>
+        <h2 className="text-xl font-semibold text-gray-900 dark:text-white mb-2">Error Loading Portfolio Database</h2>
         <p className="text-sm text-gray-500 dark:text-gray-400 max-w-md mb-6">{error}</p>
         <button
           onClick={() => window.location.reload()}
@@ -297,15 +297,15 @@ export default function App() {
   }
 
   return (
-    <div className="min-h-screen bg-[#f9fafb] dark:bg-[#0f0f11] text-gray-800 dark:text-gray-200 transition-colors duration-300 flex flex-col font-sans">
+    <div className="min-h-screen bg-[#f6f5f1] dark:bg-[#0d1014] text-gray-800 dark:text-gray-200 transition-colors duration-300 flex flex-col font-sans">
       
       {/* HEADER NAVBAR */}
-      <header className="sticky top-0 z-40 bg-[#f9fafb]/90 dark:bg-[#0f0f11]/90 backdrop-blur-md border-b border-gray-100 dark:border-gray-900/60 transition-colors">
+      <header className="sticky top-0 z-40 bg-[#f6f5f1]/90 dark:bg-[#0d1014]/90 backdrop-blur-md border-b border-gray-100 dark:border-gray-900/60 transition-colors">
         <div className="max-w-4xl mx-auto px-6 h-16 flex items-center justify-between relative">
           {/* Logo brand */}
           <button
             onClick={() => navigateTo('about')}
-            className="text-sm font-black tracking-widest text-gray-900 dark:text-white hover:text-rose-650 dark:hover:text-rose-450 transition-colors cursor-pointer uppercase"
+            className="text-sm font-semibold tracking-widest text-gray-900 dark:text-white hover:text-rose-650 dark:hover:text-rose-450 transition-colors cursor-pointer uppercase"
           >
             SUZEAI
           </button>
@@ -318,9 +318,9 @@ export default function App() {
                 <button
                   key={tab}
                   onClick={() => navigateTo(tab)}
-                  className={`px-2.5 py-1.5 text-xs font-extrabold tracking-wider rounded uppercase transition-colors ${
+                  className={`px-2.5 py-1.5 text-xs font-semibold tracking-wider rounded uppercase transition-colors ${
                     activeTab === tab
-                      ? 'text-rose-600 dark:text-rose-400 font-black'
+                      ? 'text-rose-600 dark:text-rose-400 font-semibold'
                       : 'text-gray-550 hover:text-gray-900 dark:text-gray-400 dark:hover:text-white'
                   }`}
                 >
@@ -358,14 +358,14 @@ export default function App() {
 
           {/* Mobile Navigation Dropdown Drawer */}
           {isMenuOpen && (
-            <div className="absolute top-16 left-0 right-0 bg-[#f9fafb]/95 dark:bg-[#0f0f11]/95 backdrop-blur-md border-b border-gray-100 dark:border-gray-900/60 p-4 flex flex-col gap-1.5 md:hidden shadow-lg animate-fade-in z-50">
+            <div className="absolute top-16 left-0 right-0 bg-[#f6f5f1]/95 dark:bg-[#0d1014]/95 backdrop-blur-md border-b border-gray-100 dark:border-gray-900/60 p-4 flex flex-col gap-1.5 md:hidden shadow-lg animate-fade-in z-50">
               {['about', 'projects', 'products', 'academia', 'blog', 'lab'].map((tab) => (
                 <button
                   key={tab}
                   onClick={() => navigateTo(tab)}
-                  className={`px-4 py-2.5 text-left text-xs font-extrabold tracking-wider rounded uppercase transition-colors ${
+                  className={`px-4 py-2.5 text-left text-xs font-semibold tracking-wider rounded uppercase transition-colors ${
                     activeTab === tab
-                      ? 'bg-rose-50 dark:bg-rose-950/20 text-rose-600 dark:text-rose-455 font-black'
+                      ? 'bg-rose-50 dark:bg-rose-950/20 text-rose-600 dark:text-rose-455 font-semibold'
                       : 'text-gray-600 hover:text-gray-900 dark:text-gray-400 dark:hover:text-white hover:bg-gray-100/50 dark:hover:bg-gray-800/30'
                   }`}
                 >

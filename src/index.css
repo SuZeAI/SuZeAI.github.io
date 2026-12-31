@@ -3,14 +3,33 @@
 @custom-variant dark (&:where(.dark, .dark *));
 
 @theme {
-  --color-accent: #e11d48;
-  --color-accent-hover: #be123c;
+  /* Muted "ink & steel" palette: the old rose accent is remapped to a deep slate-blue
+     so every existing rose-* utility reads as a calm, scholarly accent. */
+  --color-accent: #3d5a73;
+  --color-accent-hover: #2c4459;
+  --color-rose-50: #f1f4f6;
+  --color-rose-100: #e1e7ec;
+  --color-rose-200: #c5d0da;
+  --color-rose-300: #a3b4c3;
+  --color-rose-350: #94a7b8;
+  --color-rose-400: #8299ad;
+  --color-rose-450: #7690a6;
+  --color-rose-455: #7690a6;
+  --color-rose-500: #5c7890;
+  --color-rose-550: #4f6b83;
+  --color-rose-600: #3d5a73;
+  --color-rose-650: #34505f;
+  --color-rose-700: #2c4459;
+  --color-rose-800: #233646;
+  --color-rose-900: #1b2a37;
+  --color-rose-950: #121c25;
   --font-sans: "Inter", system-ui, -apple-system, sans-serif;
+  --font-serif: "Source Serif 4", Georgia, "Times New Roman", serif;
 }
 
 @layer base {
   body {
-    @apply bg-[#f9fafb] text-gray-700 dark:bg-[#0f0f11] dark:text-gray-300 transition-colors duration-300 antialiased selection:bg-rose-200 selection:text-rose-900 dark:selection:bg-rose-950 dark:selection:text-rose-200;
+    @apply bg-[#f6f5f1] text-gray-700 dark:bg-[#0d1014] dark:text-gray-300 transition-colors duration-300 antialiased selection:bg-rose-200 selection:text-rose-900 dark:selection:bg-rose-950 dark:selection:text-rose-200;
   }
 }
 
@@ -157,3 +176,14 @@
   color: #e06c75;
   background: transparent;
 }
+
+/* ----------------------------------------------------------------- */
+/* Expert / research tone: serif headings, calm weights             */
+/* ----------------------------------------------------------------- */
+h1, h2, h3 {
+  font-family: var(--font-serif);
+  font-weight: 600 !important;
+  letter-spacing: -0.012em;
+}
+h4, h5, h6 { letter-spacing: 0; }
+p { line-height: 1.7; }

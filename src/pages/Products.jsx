@@ -5,7 +5,7 @@ export default function Products({ products }) {
   return (
     <div className="space-y-8 animate-fade-in">
       <div className="space-y-2">
-        <h1 className="text-3xl font-extrabold tracking-tight text-gray-900 dark:text-white">
+        <h1 className="text-3xl font-semibold tracking-tight text-gray-900 dark:text-white">
           Products
         </h1>
         <p className="text-gray-500 dark:text-gray-400 text-sm">
@@ -40,7 +40,7 @@ export default function Products({ products }) {
                 </div>
 
                 <div className="space-y-2">
-                  <h3 className="text-xl font-extrabold text-gray-900 dark:text-white group-hover:text-rose-600 dark:group-hover:text-rose-400 transition-colors">
+                  <h3 className="text-xl font-semibold text-gray-900 dark:text-white group-hover:text-rose-600 dark:group-hover:text-rose-400 transition-colors">
                     {product.name}
                   </h3>
                   <p className="text-sm text-gray-500 dark:text-gray-450 leading-relaxed">
@@ -65,7 +65,7 @@ export default function Products({ products }) {
               <div className="mt-8 pt-6 border-t border-gray-100 dark:border-gray-800/80 flex items-center justify-between gap-4">
                 <div className="space-y-0.5">
                   <span className="text-[10px] font-bold text-gray-400 uppercase tracking-wider block">PRICE</span>
-                  <span className="text-lg font-black text-gray-900 dark:text-white">{product.price}</span>
+                  <span className="text-lg font-semibold text-gray-900 dark:text-white">{product.price}</span>
                 </div>
 
                 <a
